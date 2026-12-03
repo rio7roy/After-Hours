@@ -1,4 +1,4 @@
-#After Hours. A GitHub Rewind 
+# **After Hours. A GitHub Rewind**
 
 Your commits. Your chaos. Your questionable sleep schedule.
 A cinematic recap of your GitHub activity, featuring animated stats, liquid visuals and beat-synced transitions.
