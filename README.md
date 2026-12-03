@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="GitHub After Hours Banner" src="https://github.com/user-attachments/assets/3ee364ad-547c-4526-a302-2df72c4d7a85" />
 # **After Hours. A GitHub Rewind**
 
 Your commits. Your chaos. Your questionable sleep schedule.
